@@ -1,0 +1,116 @@
+[
+  {
+    "id": "strip-retro-4",
+    "name": "Strip Retro",
+    "description": "Strip 2×6 in dengan nuansa jingga hangat dan teal.",
+    "width": 600,
+    "height": 1800,
+    "printLabel": "2×6 in",
+    "background": "#FFF0D8",
+    "overlay": "frames/strip-retro-4.png",
+    "slotRadius": 18,
+    "slots": [
+      { "x": 48, "y": 172, "width": 504, "height": 336, "rotation": 0 },
+      { "x": 48, "y": 532, "width": 504, "height": 336, "rotation": 0 },
+      { "x": 48, "y": 892, "width": 504, "height": 336, "rotation": 0 },
+      { "x": 48, "y": 1252, "width": 504, "height": 336, "rotation": 0 }
+    ]
+  },
+  {
+    "id": "classic-confetti-4",
+    "name": "Konfeti Ceria",
+    "description": "Cetak 4R berisi empat momen dengan konfeti warna-warni.",
+    "width": 1200,
+    "height": 1800,
+    "printLabel": "4R",
+    "background": "#FFE6D4",
+    "overlay": "frames/classic-confetti-4.png",
+    "slotRadius": 20,
+    "slots": [
+      { "x": 78, "y": 190, "width": 504, "height": 680, "rotation": 0 },
+      { "x": 618, "y": 190, "width": 504, "height": 680, "rotation": 0 },
+      { "x": 78, "y": 906, "width": 504, "height": 680, "rotation": 0 },
+      { "x": 618, "y": 906, "width": 504, "height": 680, "rotation": 0 }
+    ]
+  },
+  {
+    "id": "classic-memphis-6",
+    "name": "Pesta Warna",
+    "description": "Enam foto ceria dengan pola Memphis yang berani.",
+    "width": 1200,
+    "height": 1800,
+    "printLabel": "4R",
+    "background": "#FFF4D2",
+    "overlay": "frames/classic-memphis-6.png",
+    "slotRadius": 18,
+    "slots": [
+      { "x": 76, "y": 196, "width": 508, "height": 458, "rotation": 0 },
+      { "x": 616, "y": 196, "width": 508, "height": 458, "rotation": 0 },
+      { "x": 76, "y": 682, "width": 508, "height": 458, "rotation": 0 },
+      { "x": 616, "y": 682, "width": 508, "height": 458, "rotation": 0 },
+      { "x": 76, "y": 1168, "width": 508, "height": 458, "rotation": 0 },
+      { "x": 616, "y": 1168, "width": 508, "height": 458, "rotation": 0 }
+    ]
+  },
+  {
+    "id": "classic-scrapbook-6",
+    "name": "Buku Tempel",
+    "description": "Enam polaroid miring dengan selotip dan catatan tangan.",
+    "width": 1200,
+    "height": 1800,
+    "printLabel": "4R",
+    "background": "#E7F0EA",
+    "overlay": "frames/classic-scrapbook-6.png",
+    "slotRadius": 10,
+    "slots": [
+      { "x": 125, "y": 175, "width": 440, "height": 400, "rotation": -3 },
+      { "x": 635, "y": 175, "width": 440, "height": 400, "rotation": 2.5 },
+      { "x": 125, "y": 690, "width": 440, "height": 400, "rotation": 2.5 },
+      { "x": 635, "y": 690, "width": 440, "height": 400, "rotation": -3 },
+      { "x": 125, "y": 1205, "width": 440, "height": 400, "rotation": -2.5 },
+      { "x": 635, "y": 1205, "width": 440, "height": 400, "rotation": 3 }
+    ]
+  },
+  {
+    "id": "classic-comic-8",
+    "name": "Komik Pop",
+    "description": "Delapan foto bergaya komik dengan balon kata seru.",
+    "width": 1200,
+    "height": 1800,
+    "printLabel": "4R",
+    "background": "#BEE7FF",
+    "overlay": "frames/classic-comic-8.png",
+    "slotRadius": 14,
+    "slots": [
+      { "x": 68, "y": 192, "width": 520, "height": 336, "rotation": 0 },
+      { "x": 612, "y": 192, "width": 520, "height": 336, "rotation": 0 },
+      { "x": 68, "y": 550, "width": 520, "height": 336, "rotation": 0 },
+      { "x": 612, "y": 550, "width": 520, "height": 336, "rotation": 0 },
+      { "x": 68, "y": 908, "width": 520, "height": 336, "rotation": 0 },
+      { "x": 612, "y": 908, "width": 520, "height": 336, "rotation": 0 },
+      { "x": 68, "y": 1266, "width": 520, "height": 336, "rotation": 0 },
+      { "x": 612, "y": 1266, "width": 520, "height": 336, "rotation": 0 }
+    ]
+  },
+  {
+    "id": "strip-party-8",
+    "name": "Strip Pesta",
+    "description": "Strip 2×6 in bertema pesta malam dengan delapan foto.",
+    "width": 600,
+    "height": 1800,
+    "printLabel": "2×6 in",
+    "background": "#2B2D6E",
+    "overlay": "frames/strip-party-8.png",
+    "slotRadius": 12,
+    "slots": [
+      { "x": 28, "y": 166, "width": 262, "height": 348, "rotation": 0 },
+      { "x": 310, "y": 166, "width": 262, "height": 348, "rotation": 0 },
+      { "x": 28, "y": 532, "width": 262, "height": 348, "rotation": 0 },
+      { "x": 310, "y": 532, "width": 262, "height": 348, "rotation": 0 },
+      { "x": 28, "y": 898, "width": 262, "height": 348, "rotation": 0 },
+      { "x": 310, "y": 898, "width": 262, "height": 348, "rotation": 0 },
+      { "x": 28, "y": 1264, "width": 262, "height": 348, "rotation": 0 },
+      { "x": 310, "y": 1264, "width": 262, "height": 348, "rotation": 0 }
+    ]
+  }
+]
